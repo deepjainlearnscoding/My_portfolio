@@ -9,13 +9,14 @@
 Welcome to **DEEP'S WORLD** — an interactive, gamified developer portfolio where visitors explore my journey through a custom-built 2D side-scrolling adventure.
 
 <p>
-  <img src="https://img.shields.io/badge/Status-Active%20Development-788C50?style=for-the-badge" alt="Project Status: Active Development" />
+  <a href="https://deepsworld.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-deepsworld.vercel.app-788C50?style=for-the-badge&logo=vercel&logoColor=E9E0C8" alt="Live Demo on Vercel" /></a>
   <img src="https://img.shields.io/badge/Next.js-16.5-344B35?style=for-the-badge&logo=nextdotjs&logoColor=E9E0C8" alt="Next.js 16.5" />
   <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Phaser-4.3-B58B5B?style=for-the-badge" alt="Phaser 4.3" />
 </p>
 
 <p>
+  <a href="https://deepsworld.vercel.app/"><b>Live Demo</b></a> •
   <a href="#-experience-the-adventure">Explore Gameplay</a> •
   <a href="#%EF%B8%8F-world-exploration">World Map</a> •
   <a href="#-features">Features</a> •
@@ -325,11 +326,13 @@ This project currently requires **no environment variables**. All portfolio cont
 
 ## 🌐 Deployment
 
-The project is ready for **Vercel** (zero server-side secrets required):
+The portfolio is live on **Vercel** at **[https://deepsworld.vercel.app/](https://deepsworld.vercel.app/)** (zero server-side secrets required).
 
-1. Push your repository to GitHub (`deepjainlearnscoding/My_portfolio`).
-2. Import the repository in [Vercel](https://vercel.com/new).
-3. Keep the default Next.js build settings (`npm run build`) and deploy.
+To deploy your own fork or updates:
+
+1. Push changes to GitHub (`deepjainlearnscoding/My_portfolio`).
+2. Import or auto-deploy from `main` in [Vercel](https://vercel.com/new).
+3. Keep the default Next.js build settings (`npm run build`).
 
 Both `/` and `/resume` prerender cleanly as static Next.js routes.
 
@@ -359,7 +362,7 @@ Developer interested in AI, machine learning, web development, and interactive d
 - **GitHub:** [github.com/deepjainlearnscoding](https://github.com/deepjainlearnscoding)
 - **LinkedIn:** [linkedin.com/in/deep-sand-7a0611371](https://www.linkedin.com/in/deep-sand-7a0611371)
 - **Email:** [deepbhai094@gmail.com](mailto:deepbhai094@gmail.com)
-- **Portfolio Live URL:** https://deepsworld.vercel.app/
+- **Portfolio Live URL:** [deepsworld.vercel.app](https://deepsworld.vercel.app/)
 
 ---
 
