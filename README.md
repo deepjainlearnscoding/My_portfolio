@@ -359,7 +359,7 @@ Developer interested in AI, machine learning, web development, and interactive d
 - **GitHub:** [github.com/deepjainlearnscoding](https://github.com/deepjainlearnscoding)
 - **LinkedIn:** [linkedin.com/in/deep-sand-7a0611371](https://www.linkedin.com/in/deep-sand-7a0611371)
 - **Email:** [deepbhai094@gmail.com](mailto:deepbhai094@gmail.com)
-- **Portfolio Live URL:** *Pending deployment (placeholder — add Vercel URL after deploying)*
+- **Portfolio Live URL:** https://deepsworld.vercel.app/
 
 ---
 
